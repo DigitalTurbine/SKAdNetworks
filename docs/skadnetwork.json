@@ -53,7 +53,7 @@
     },
     {
       "entity_name": "MediaMath, Inc",
-      "entity_domain": " mediamath.com",
+      "entity_domain": "mediamath.com",
       "skadnetwork_id": "n6fk4nfna4.skadnetwork",
       "creation_date": "2022-03-02T00:00:00.000Z"
     },
@@ -104,6 +104,12 @@
       "entity_domain": "youappi.com",
       "skadnetwork_id": "3rd42ekr43.skadnetwork",
       "creation_date": "2021-06-14T00:00:00.000Z"
+    },
+    {
+      "entity_name": "Snap Inc.",
+      "entity_domain": "snap.com",
+      "skadnetwork_id": "424m5254lk.skadnetwork",
+      "creation_date": "2021-08-22T00:00:00.000Z"
     },
     {
       "entity_name": "Blis Media Ltd",
@@ -415,7 +421,7 @@
     },
     {
       "entity_name": "Remoby",
-      "entity_domain": "Remoby.com",
+      "entity_domain": "remoby.com",
       "skadnetwork_id": "h65wbv5k3f.skadnetwork",
       "creation_date": "2023-07-31T00:00:00.000Z"
     },
@@ -429,7 +435,7 @@
       "entity_name": "Ironsource",
       "entity_domain": "ironsrc.com",
       "skadnetwork_id": "su67r6k2v3.skadnetwork",
-      "creation_date": "2024-01-09T00:00:00.000Z"
+      "creation_date": "2021-01-21T00:00:00.000Z"
     },
     {
       "entity_name": "IQzone",
@@ -568,6 +574,12 @@
       "entity_domain": "groovinads.com",
       "skadnetwork_id": "6h82f75d2w.skadnetwork",
       "creation_date": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "entity_name": "Yieldmo",
+      "entity_domain": "yieldmo.com",
+      "skadnetwork_id": "hjevpa356n.skadnetwork",
+      "creation_date": "2026-12-02T00:00:00.000Z"
     }
   ]
 } 
